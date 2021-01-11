@@ -1,4 +1,3 @@
-<p> wspierane operacje </p>
 <ol>
 <li>Zmiana na duże litery - 'upper'</li>
 <li>Zmiana na małe litery - 'lower'</li>
