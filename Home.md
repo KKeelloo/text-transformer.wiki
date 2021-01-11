@@ -1,5 +1,5 @@
 <p>Dla osób pracujących z danymi tekstowymi nasza aplikacja Text Transformer umożliwi transformacje danych tekstowych (np. zmiana wielkości liter, eliminacja duplikatów, itd.). Aplikacja będzie dostępna poprzez GUI a także zdalne API dzięki czemu będzie można ją zintegrować z istniejącymi narzędziami.</p>
-<p> dokumentacja [Link Text](https://kkeelloo.github.io/text-transformer/index.html) </p>
+<p> dokumentacja https://kkeelloo.github.io/text-transformer/index.html </p>
 <p> retrospekcja https://padlet.com/mateuszollek/rwz74ydkh5g3169d </p>
 <p> jedynym znalezionym problemem były narzędzia do zarządzania backlogiem, teraz używane jedynie github issues </p>
 <p> wspierane operacje </p>
