@@ -8,4 +8,5 @@
 <li>Zmiana liczb zmiennoprzecinkowych na słowa - 'dd'</li>
 <li>Usuwanie powtarzających się słów - 'rep'</li>
 <li>Odwracanie ciągu zaków - 'ix'</li>
+<li>Tekst do formatu latex - 'latex'</li>
 </ol>
